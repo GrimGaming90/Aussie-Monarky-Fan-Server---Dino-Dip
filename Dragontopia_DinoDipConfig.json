@@ -41,6 +41,38 @@
             "chancetodrop": 0.9
           },
           {
+            "dino": "/Arcticfox/Polarfuchs/Arctic_Fox/ArcticFox_Character_BP.ArcticFox_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Arcticfox/Polarfuchs/Great_Arctic_Fox/GreatArcticfox_Character_BP.GreatArcticfox_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/DragonKingdom/Dragons/ZD1/T0_Zaldrir/K_ZaldrirDragon_Character_BP_T0.K_ZaldrirDragon_Character_BP_T0_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/DragonKingdom/Dragons/ZD1/K_ZaldrirDragon_Character_BP_T1.K_ZaldrirDragon_Character_BP_T1_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/DragonKingdom/Dragons/ZD1/K_ZaldrirDragon_Character_BP_T2.K_ZaldrirDragon_Character_BP_T2_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/DragonKingdom/Dragons/ZD1/K_ZaldrirDragon_Character_BP_T3.K_ZaldrirDragon_Character_BP_T3_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/DragonKingdom/Dragons/ZD1/K_ZaldrirDragon_Character_BP_T4.K_ZaldrirDragon_Character_BP_T4_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/DragonKingdom/Dragons/ZD1/K_ZaldrirDragon_Character_BP_T5.K_ZaldrirDragon_Character_BP_T5_C",
+            "chancetodrop": 0.9
+          },
+          {
             "dino": "/Game/PrimalEarth/Dinos/Diplocaulus/Diplocaulus_Character_BP.Diplocaulus_Character_BP_C",
             "chancetodrop": 0.9
           },

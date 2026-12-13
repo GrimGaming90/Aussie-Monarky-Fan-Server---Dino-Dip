@@ -21,6 +21,14 @@
             "chancetodrop": 0.9
           },
           {
+            "dino": "/PrehistoricBeasts2/Anzu/BPs/Anzu_Character_BP_Aberrant.Anzu_Character_BP_Aberrant_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/PrehistoricBeasts2/Anzu/BPs/Anzu_Character_BP.Anzu_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
             "dino": "/Game/PrimalEarth/Dinos/Chalicotherium/Chalico_Character_BP.Chalico_Character_BP_C",
             "chancetodrop": 0.9
           },
